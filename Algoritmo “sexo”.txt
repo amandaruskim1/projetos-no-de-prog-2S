@@ -1,0 +1,44 @@
+Algoritmo “sexo”
+Var
+   Int i=0, sexo [75], idade [75], esporte [75], contBas=0, contVol=0, contFut=0, contFem=0, contMasc=0 ;
+   Real somaidadeBas=0, somaidadeVol=0, somaidadeFut=0, somaidadeFem=0, somaidadeMasc=0, mediaBas=0, mediaVol=0, mediaFut=0, mediaFem=0, mediaMasc=0;     
+Inicio
+{
+          Para(i=0; i<75; i++){
+               leia (sexo [i], idade [i], esporte [i] );
+               se (esporte [i] == 1){  
+                    contBas++ ;
+                    somaidadeBas += idade [ i ];
+               }
+               se (esporte [i] == 2){ 
+                    contVol++ ;
+                    somaidadeVol += idade [i];
+               }
+              se (esporte [i] == 3) {
+                   contFut++ ;
+                   somaidadeFut += idade [i];
+              }
+              se (sexo [i] == 0)
+              {
+                   contFem ++;
+                   somaidadeFem += idade[i];
+              }
+              se (sexo [i] == 1) {
+                  contMasc++;
+                  somaidadeMasc += idade[i];
+              }
+        }
+mediaBas = somaidadeBas / contBas;
+mediaVol = somaidadeVol / contVol;
+mediaFut = somaidadeFut / contFut;
+mediaFem = somaidadeFem / contFem;
+mediaMasc = somaidadeMasc / contMasc;
+
+escreval (“Média do basquete: ”, mediaBas);
+escreval (“Média do vôlei: ”, mediaVol);
+escreval (“Média do Futebol: ”, mediaFut);
+escreval (“Média de Meninas: ”, mediaFem);
+escreval (“Média de Meninos: ”, mediaMasc);
+}
+
+

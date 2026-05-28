@@ -1,0 +1,82 @@
+```visualg
+algoritmo "questao 5"
+Var
+   Int i=0, sexo [75], idade [75], esporte [75];
+   int contBas=0, contVol=0, contFut=0, contFem=0, contMasc=0;
+   int contBasFem=0, contBasMasc=0, contVolFem=0, contVolMasc=0, contFutFem=0, contFutMasc=0;
+   real somaidadeBas=0, somaidadeVol=0, somaidadeFut=0, somaidadeFem=0, somaidadeMasc=0;
+   real mediaBas=0, mediaVol=0, mediaFut=0, mediaFem=0, mediaMasc=0;
+   real perBasFem,perBasMasc, perVolFem, perVolMasc, perFutFem, perFutMasc;     
+Inicio
+{
+          Para (i=0; i<75; i++) {
+               leia (sexo [i], idade [i], esporte [i]);
+               se (esporte [i] == 1) {  
+                    contBas++ ;
+                    somaidadeBas += idade [ i ];
+                       se(sexo[i] == 0){
+                        contBasFem++;
+                       }
+                       se(sexo[i] == 1){
+                        contBasMasc++;
+                       }
+               }
+               se (esporte [i] == 2) { 
+                    contVol++ ;
+                    somaidadeVol += idade [i] ;
+                      se(sexo[i] == 0){
+                         contVolFem++;
+                      }
+                      se(sexo[i] == 1){
+                         contVolMasc++;
+                      }
+               }
+              se (esporte [i] == 3) {
+                   contFut++ ;
+                   somaidadeFut += idade [i] ;
+                      se(sexo[i] == 0){
+                         contFutFem++;
+                      }
+                      se(sexo[i] == 1){
+                         contFutMasc++;
+                      }              
+              }
+              se (sexo [i] == 0)
+              {
+                   contFem ++;
+                   somaidadeFem += idade[i];
+              }
+              se (sexo [i] == 1) {
+                  contMasc++;
+                  somaidadeMasc += idade[i];
+             }
+        }
+mediaBas = somaidadeBas / contBas;
+mediaVol = somaidadeVol / contVol;
+mediaFut = somaidadeFut / contFut;
+mediaFem = somaidadeFem / contFem;
+mediaMasc = somaidadeMasc / contMasc ;
+perBasFem = (contBasFem * 100) / contBas;
+perBasMasc = (contBasMasc * 100) /contBas;
+perVolFem = (contVolFem * 100) / contVol;
+perVolMasc = (contVolMasc * 100) /contVol;
+perFutFem = (contFutFem * 100) / contFut;
+perFutMasc = (contFutMasc * 100) /contFut;
+
+
+escreval (“Media do basquete: ”, mediaBas);
+escreval (“Media do volei: ”, mediaVol);
+escreval (“Media do Futebol: ”, mediaFut);
+escreval (“Media de Meninas: ”, mediaFem);
+escreval (“Media de Meninos: ”, mediaMasc);
+escreval (“Percentual de meninas que praticam basquete: ”, perBasFem);
+escreval (“Percentual de meninos que praticam basquete: ”, perBasMasc);
+escreval (“Percentual de meninas que praticam volei: ”, perVolFem);
+escreval (“Percentual de meninos que praticam volei: ”, perVolMasc);
+escreval (“Percentual de meninas que praticam futebol: ”, perFutFem);
+escreval (“Percentual de meninos que praticam futebol: ”, perFutMasc);
+}
+
+
+
+```
